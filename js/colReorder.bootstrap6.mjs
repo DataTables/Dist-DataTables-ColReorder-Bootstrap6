@@ -2,7 +2,7 @@
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
-import DataTable from 'datatables.net-bs6';
+import DataTable from 'datatables.net-bs';
 import ColReorder from 'datatables.net-colreorder';
 
 

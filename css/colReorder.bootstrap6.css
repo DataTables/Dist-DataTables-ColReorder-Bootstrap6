@@ -25,6 +25,6 @@ table.dataTable tbody tr td.dtcr-moving-last {
 }
 
 :root {
-  --dtcr-insert_color: #0d6efd;
-  --dtcr-cloned_background: rgb(13, 110, 253);
+  --dtcr-insert_color: var(--bs-primary-base);
+  --dtcr-cloned_background: var(--bs-secondary-base);
 }
